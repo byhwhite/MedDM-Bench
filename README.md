@@ -170,7 +170,7 @@ If you find **MedDM-Bench** useful in your research, please consider citing:
 ```bibtex
 @misc{meddmbench2026,
   title  = {MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine},
-  author = {MedDM-Bench Authors},
+  author = {Bai, Yunhao and Qiu, Zhongwei and Guo, Guangyu and Zhong, Wenqi and Jiang, Juntao and Yu, Qinji and MOK, Tony C. W. and Zhang, Ling and Wang, Yan},
   year   = {2026},
   url    = {https://github.com/byhwhite/MedDM-Bench}
 }
