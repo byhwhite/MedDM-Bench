@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meddm-bench"
+version = "1.0.0"
+description = "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine (Cohort Builder, Inference, and Diagnostic Evaluation Suite)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "MedDM-Bench Authors"}]
+dependencies = [
+  "pydantic>=2.7,<3",
+  "PyYAML>=6,<7",
+  "numpy>=1.24",
+  "Pillow>=10.0",
+  "scikit-learn>=1.3",
+  "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+fast = ["orjson>=3.9,<4", "pyarrow>=14.0"]
+vision = ["torch>=2.2", "transformers>=4.45", "open-clip-torch>=2.24", "torchxrayvision>=1.2"]
+tabular = ["catboost>=1.2"]
+
+[project.scripts]
+meddm-bench = "jev2llm_benchmark.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "01_cohort_benchmark_builder/src"}
+
+[tool.setuptools.packages.find]
+where = ["01_cohort_benchmark_builder/src"]
+
+[tool.setuptools.package-data]
+jev2llm_benchmark = ["py.typed"]

@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Brier scores after accounting for the probability scale. JEV and GPT use the existing patient-OOF Platt predictions. LR and CatBoost use their new supervised OOF probabilities; all rows share the stated task supports.}
+\label{tab:baseline_calibrated}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Model & ED critical & 72h return & In-hospital death & ICU after 24h \\
+\midrule
+JEV-1.14 (OOF Platt) & 0.198 & 0.247 & 0.140 & 0.220 \\
+GPT-6.1-sol (OOF Platt) & 0.183 & 0.245 & 0.116 & 0.201 \\
+LR & 0.188 & 0.252 & 0.159 & 0.259 \\
+CatBoost & 0.180 & 0.255 & 0.124 & 0.210 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

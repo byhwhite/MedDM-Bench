@@ -1,0 +1,29 @@
+{
+  "code_license": {
+    "spdx": "Apache-2.0",
+    "file": "LICENSE"
+  },
+  "data_sources": {
+    "mimic": {
+      "datasets": [
+        "MIMIC-IV v3.1",
+        "MIMIC-IV-ED v2.2",
+        "MIMIC-IV-Note v2.2",
+        "MIMIC-CXR-JPG v2.0.0"
+      ],
+      "license": "PhysioNet Credentialed Health Data License 1.5.0",
+      "file": "LICENSES/MIMIC_LICENSE.txt",
+      "redistributed_in_repo": false,
+      "index_type": "pure_mimic_primary_keys_only"
+    }
+  },
+  "public_artifacts": [
+    "cohort_builder_code",
+    "pure_mimic_primary_key_indexes",
+    "prompts_and_json_schemas",
+    "b1_single_pass_logits_scorer",
+    "diagnostic_evaluation_suite",
+    "aggregate_audit_tables",
+    "synthetic_smoke_fixtures"
+  ]
+}

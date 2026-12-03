@@ -1,0 +1,75 @@
+{
+  "item": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0002",
+    "primitive": "choice",
+    "organ": "cardiovascular",
+    "task_type": "treatment_procedure",
+    "question": "What is the most likely ED disposition for this synthetic patient?",
+    "state": {
+      "note": "Fully synthetic example, not derived from any real record.",
+      "age_band": "70-79",
+      "chief_complaint": "Synthetic chest discomfort",
+      "vitals": {
+        "heart_rate": 98,
+        "systolic_bp": 150,
+        "spo2": 97
+      },
+      "image": "images/synthetic_cxr_002.png"
+    },
+    "criteria": {
+      "kind": "choice",
+      "instructions": "Select the single best answer.",
+      "options": [
+        {
+          "id": "home",
+          "label": "Discharged home"
+        },
+        {
+          "id": "admitted",
+          "label": "Admitted to hospital"
+        },
+        {
+          "id": "transferred",
+          "label": "Transferred to another facility"
+        },
+        {
+          "id": "left",
+          "label": "Left without being seen"
+        }
+      ]
+    },
+    "metadata": {
+      "source_family": "other",
+      "difficulty": "easy",
+      "gold_grade": "G2",
+      "provenance_ref": "synthetic-smoke-provenance-0002",
+      "cluster_id": "synthetic-smoke-cluster-0002",
+      "tags": [
+        "synthetic",
+        "smoke"
+      ],
+      "generation_method": "synthetic-smoke",
+      "reviewed": false,
+      "quality_score": 1.0
+    }
+  },
+  "gold": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0002",
+    "answer": {
+      "kind": "choice",
+      "option_id": "admitted"
+    },
+    "grade": "G2",
+    "rule_id": "synthetic-smoke-rule"
+  },
+  "synthetic_prediction": {
+    "probabilities": {
+      "home": 0.15,
+      "admitted": 0.65,
+      "transferred": 0.15,
+      "left": 0.05
+    }
+  }
+}

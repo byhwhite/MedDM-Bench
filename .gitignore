@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentialed MIMIC Data & Local Artifacts (DO NOT COMMIT)
+data/
+work/
+staging/
+runs/
+private/
+*.jsonl.gz
+*.restricted.json
+*.env
+.env
+
+# Model Weights
+models/
+weights/
+*.safetensors
+*.bin
+*.pt

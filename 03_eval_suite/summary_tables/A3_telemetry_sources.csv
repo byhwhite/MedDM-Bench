@@ -1,0 +1,30 @@
+model,condition,source,timing_definition,n
+DeepSeek,text,formal API ledger,api_ordinal,9947
+GLM,text,formal API ledger,api_ordinal,10019
+GPT,text,formal API ledger,api_ordinal,10015
+Gemini,text,formal API ledger,api_ordinal,10015
+HuatuoGPT-Vision-34B,text,HuatuoGPT-Vision-34B H20 shards,local_sample,8029
+JEV,text,JEV1.13 initial ledger,api_ordinal,9993
+JEV,text,JEV1.13 portable retry ledger,api_request,28
+JEV-1.14,text,JEV1.14 ledger-initial,api_request,9982
+JEV-1.14,text,JEV1.14 ledger-retry1,api_request,34
+JEV-1.14,text,JEV1.14 ledger-retry2,api_request,5
+Lingshu-32B,text,Lingshu-32B H20 shards,local_sample,10021
+Microsoft decision-1,text,Microsoft final valid attempt,api_request,10021
+DeepSeek,text_image,formal API ledger,api_ordinal,9487
+GLM,text_image,formal API ledger,api_ordinal,10016
+GPT,text_image,formal API ledger,api_ordinal,10013
+Gemini,text_image,formal API ledger,api_ordinal,10012
+HuatuoGPT-Vision-34B,text_image,HuatuoGPT-Vision-34B H20 shards,local_sample,7930
+JEV-1.14,text_image,JEV1.14 image audit archives,api_request,10021
+Lingshu-32B,text_image,Lingshu-32B H20 shards,local_sample,10021
+DeepSeek,text_report,formal API ledger,api_ordinal,9934
+GLM,text_report,formal API ledger,api_ordinal,10020
+GPT,text_report,formal API ledger,api_ordinal,10012
+Gemini,text_report,formal API ledger,api_ordinal,10018
+JEV,text_report,JEV1.13 initial ledger,api_ordinal,10001
+JEV,text_report,JEV1.13 portable retry ledger,api_request,19
+JEV-1.14,text_report,JEV1.14 ledger-initial,api_request,9978
+JEV-1.14,text_report,JEV1.14 ledger-retry1,api_request,40
+JEV-1.14,text_report,JEV1.14 ledger-retry2,api_request,2
+Microsoft decision-1,text_report,Microsoft final valid attempt,api_request,10020

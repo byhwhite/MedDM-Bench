@@ -1,0 +1,21 @@
+{
+  "weight_sha256": "1a914ae802170187a4852e594708206c12468eeeefd66aa4e8e26141649d61a4",
+  "weights": "densenet121-res224-chex",
+  "torch": "2.5.1+cu124",
+  "xrv": "1.5.7",
+  "threads": 8,
+  "seconds": 554.8360106945038,
+  "images": 1471,
+  "label_map": {
+    "cxr_atelectasis": 0,
+    "cxr_cardiomegaly": 10,
+    "cxr_consolidation": 1,
+    "cxr_edema": 4,
+    "cxr_lung_opacity": 16,
+    "cxr_pleural_effusion": 7,
+    "cxr_pneumothorax": 3
+  },
+  "preprocessing": "8-bit grayscale; XRV normalize [-1024,1024]; center square crop; XRV skimage resize224",
+  "output": "sigmoid logits; op_threshs=None; no op_norm",
+  "image_manifest_sha256": "258649c32366426953b16acb31a695288c2666e2640150838402ff279ca84077"
+}

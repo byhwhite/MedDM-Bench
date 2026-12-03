@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "checks": {
+    "patient_isolation_and_historical_folds": true,
+    "saved_model_predictions_replayed": 9532,
+    "saved_model_max_abs_error": 0.0,
+    "all_fold_preprocessors_refit_from_training_only": true,
+    "heldout_vocabulary_fixture": true,
+    "cart_complete_cases": 2054,
+    "cart_boundary_fixtures": 960,
+    "cart_upstream_source_sha256": "ee09958daf7054e0995a6fa7131a8dba6d60554ae60a5c0e5928fd062419e68b",
+    "weighted_tied_metric_fixtures": true,
+    "original_paper_points_reproduced": 166,
+    "cxr_prediction_count": 1622,
+    "cxr_image_count": 1471,
+    "cxr_weight_hash_verified": true,
+    "interval_validity": true
+  }
+}

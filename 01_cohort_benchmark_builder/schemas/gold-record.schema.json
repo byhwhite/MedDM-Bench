@@ -1,0 +1,275 @@
+{
+  "$defs": {
+    "ChoiceGold": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "choice",
+          "default": "choice",
+          "title": "Kind",
+          "type": "string"
+        },
+        "option_id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Option Id",
+          "type": "string"
+        },
+        "acceptable_option_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 20,
+          "title": "Acceptable Option Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "option_id"
+      ],
+      "title": "ChoiceGold",
+      "type": "object"
+    },
+    "EvidenceSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Field",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "quote_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Quote Sha256"
+        }
+      },
+      "required": [
+        "field",
+        "start",
+        "end"
+      ],
+      "title": "EvidenceSpan",
+      "type": "object"
+    },
+    "GoldGrade": {
+      "enum": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "title": "GoldGrade",
+      "type": "string"
+    },
+    "JsonValue": {},
+    "NoulGold": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "noul",
+          "default": "noul",
+          "title": "Kind",
+          "type": "string"
+        },
+        "probability": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Probability",
+          "type": "number"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        }
+      },
+      "required": [
+        "probability"
+      ],
+      "title": "NoulGold",
+      "type": "object"
+    },
+    "ScoreGold": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "score",
+          "default": "score",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "tolerance": {
+          "default": 0.0,
+          "minimum": 0.0,
+          "title": "Tolerance",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "title": "ScoreGold",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Private/restricted answer record stored independently of public items.",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "item_id": {
+      "maxLength": 128,
+      "minLength": 8,
+      "title": "Item Id",
+      "type": "string"
+    },
+    "answer": {
+      "discriminator": {
+        "mapping": {
+          "choice": "#/$defs/ChoiceGold",
+          "noul": "#/$defs/NoulGold",
+          "score": "#/$defs/ScoreGold"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/ChoiceGold"
+        },
+        {
+          "$ref": "#/$defs/NoulGold"
+        },
+        {
+          "$ref": "#/$defs/ScoreGold"
+        }
+      ],
+      "title": "Answer"
+    },
+    "grade": {
+      "$ref": "#/$defs/GoldGrade"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/EvidenceSpan"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "rationale": {
+      "anyOf": [
+        {
+          "maxLength": 8000,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rationale"
+    },
+    "reviewer": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reviewer"
+    },
+    "policy_id": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Policy Id"
+    },
+    "rule_id": {
+      "anyOf": [
+        {
+          "maxLength": 200,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rule Id"
+    },
+    "rule_version": {
+      "anyOf": [
+        {
+          "maxLength": 100,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rule Version"
+    },
+    "rule_output": {
+      "additionalProperties": {
+        "$ref": "#/$defs/JsonValue"
+      },
+      "title": "Rule Output",
+      "type": "object"
+    }
+  },
+  "required": [
+    "item_id",
+    "answer",
+    "grade"
+  ],
+  "title": "GoldRecord",
+  "type": "object"
+}

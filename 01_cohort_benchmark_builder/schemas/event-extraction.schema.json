@@ -1,0 +1,122 @@
+{
+  "$defs": {
+    "EventEvidenceSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "field": {
+          "pattern": "^selected_passages\\[[0-2]\\]\\.text$",
+          "title": "Field",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "field",
+        "quote",
+        "start",
+        "end"
+      ],
+      "title": "EventEvidenceSpan",
+      "type": "object"
+    },
+    "ExtractedPmcEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "event_type": {
+          "$ref": "#/$defs/TaskType"
+        },
+        "label": {
+          "$ref": "#/$defs/PmcEventLabel"
+        },
+        "span": {
+          "$ref": "#/$defs/EventEvidenceSpan"
+        }
+      },
+      "required": [
+        "event_type",
+        "span",
+        "label"
+      ],
+      "title": "ExtractedPmcEvent",
+      "type": "object"
+    },
+    "PmcEventLabel": {
+      "enum": [
+        "diagnosis_documented",
+        "diagnosis_explicitly_negated",
+        "treatment_performed",
+        "treatment_explicitly_not_performed",
+        "medication_started",
+        "medication_stopped",
+        "medication_administered",
+        "medication_explicitly_not_administered",
+        "adverse_event_explicitly_attributed",
+        "outcome_death",
+        "outcome_improved",
+        "outcome_recovered",
+        "outcome_recurrence",
+        "followup_interval",
+        "followup_recurrence",
+        "followup_explicit_no_recurrence",
+        "investigation_abnormal",
+        "investigation_normal",
+        "investigation_finding_documented",
+        "risk_factor_documented",
+        "family_history_present",
+        "family_history_explicitly_absent",
+        "differential_considered",
+        "differential_ruled_out"
+      ],
+      "title": "PmcEventLabel",
+      "type": "string"
+    },
+    "TaskType": {
+      "enum": [
+        "screening_risk",
+        "diagnosis",
+        "differential_diagnosis",
+        "investigation_interpretation",
+        "treatment_procedure",
+        "medication",
+        "adverse_event_complication",
+        "prognosis_outcome",
+        "follow_up_recurrence"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "The complete external-model output: facts only, never questions or gold.",
+  "properties": {
+    "events": {
+      "items": {
+        "$ref": "#/$defs/ExtractedPmcEvent"
+      },
+      "maxItems": 20,
+      "minItems": 0,
+      "title": "Events",
+      "type": "array"
+    }
+  },
+  "required": [
+    "events"
+  ],
+  "title": "EventExtraction",
+  "type": "object"
+}

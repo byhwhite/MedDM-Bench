@@ -1,0 +1,38 @@
+version: "2.0"
+organs:
+  - {id: cardiovascular, label: Cardiovascular}
+  - {id: respiratory, label: Respiratory}
+  - {id: gastrointestinal, label: Gastrointestinal}
+  - {id: hepatobiliary, label: Hepatobiliary}
+  - {id: pancreatic, label: Pancreatic}
+  - {id: renal, label: Renal}
+  - {id: urinary, label: Urinary}
+  - {id: reproductive_obstetric, label: Reproductive and obstetric}
+  - {id: neurologic, label: Neurologic}
+  - {id: endocrine_metabolic, label: Endocrine and metabolic}
+  - {id: hematologic, label: Hematologic}
+  - {id: immune_rheumatologic, label: Immune and rheumatologic}
+  - {id: musculoskeletal, label: Musculoskeletal}
+  - {id: dermatologic, label: Dermatologic}
+  - {id: ophthalmic, label: Ophthalmic}
+  - {id: otolaryngologic_oral, label: Otolaryngologic and oral}
+task_types:
+  - {id: screening_risk, label: Screening and risk assessment}
+  - {id: diagnosis, label: Diagnosis}
+  - {id: differential_diagnosis, label: Differential diagnosis}
+  - {id: investigation_interpretation, label: Investigation and interpretation}
+  - {id: treatment_procedure, label: Treatment and procedure}
+  - {id: medication, label: Medication}
+  - {id: adverse_event_complication, label: Adverse event and complication}
+  - {id: prognosis_outcome, label: Prognosis and outcome}
+  - {id: follow_up_recurrence, label: Follow-up and recurrence}
+secondary_categories:
+  - {id: infection, label: Infection}
+  - {id: oncology, label: Oncology}
+  - {id: psychiatric, label: Psychiatric}
+  - {id: icu, label: Intensive care}
+scenarios:
+  - {id: acs, label: Acute coronary syndrome}
+  - {id: stroke, label: Stroke}
+  - {id: sepsis, label: Sepsis}
+  - {id: adverse_drug_event, label: Adverse drug event}

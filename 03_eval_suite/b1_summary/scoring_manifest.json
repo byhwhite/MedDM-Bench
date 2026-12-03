@@ -1,0 +1,15 @@
+{
+  "input_sha256": "40d938dc341ebd46ea054905e5fbb6ea4f04b9044b355d57072eaa30558b587a",
+  "selection_registry_sha256": "9d0660086bc22be2df238e33f539ebbeb7bb4078c575c117f0ef3242126a072a",
+  "gold_sha256": "6497b989cfbd709d500a1ecc06fdeea79e0998528573d5ef1515a06a324d71c0",
+  "models": [
+    "Qwen2.5-VL-7B-Instruct",
+    "Lingshu-32B"
+  ],
+  "requests_per_model": 6663,
+  "bootstrap_seed": 20261120,
+  "bootstrap_replicates": 2000,
+  "bootstrap_cluster": "patient",
+  "delta": "single_forward minus json",
+  "results": 24
+}

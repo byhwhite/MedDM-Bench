@@ -1,0 +1,31 @@
+{
+  "version": "jev-unified-full-analysis-v1",
+  "frozen_before_new_results": true,
+  "scope": "All 10021 original text_image task records, 14 tasks; prior exploratory use disclosed",
+  "primary_arms": ["direct", "guided_single", "workflow"],
+  "primary_contrasts": [["workflow", "direct"], ["workflow", "guided_single"]],
+  "per_task_metrics": {
+    "noul": ["auroc", "binary_brier", "accuracy_at_0.5"],
+    "choice": ["accepted_accuracy", "primary_label_multiclass_brier", "logloss_point_only"],
+    "score": ["clinical_level_expected_mae", "raw_scalar_mae_if_defined", "modal_accuracy"]
+  },
+  "score_response_policy": "Preserve raw wire score and probabilities; distinguish exact vs feasible two-decimal rounding using original joint feasibility logic. Do not normalize. Clinical expected level is unavailable when probability sum differs from one by more than 1e-5; disclose probability support and rounding categories separately.",
+  "support": "Per-task paired common valid support plus full selected coverage and failure types; no imputation or replacement of failed answers",
+  "bootstrap": {"cluster": "patient", "replicates": 2000, "interval": "95% percentile, numpy linear", "seed_base": 20261021, "single_class_auroc": "undefined, count and do not redraw", "paired_weights": "shared within each task and contrast"},
+  "multiplicity": "Pointwise descriptive intervals; no total task-win leaderboard or universal superiority declaration",
+  "selective_evaluation": {
+    "signal": "workflow final evidence_sufficient; lower values reviewed/abstained first",
+    "primary_answers": "Always retained, including low sufficiency",
+    "matched_coverage": [0.5, 0.7, 0.8, 0.9, 1.0],
+    "comparator": "final-answer confidence ranking; Noul max(p,1-p); Choice chosen-label probability; Score maximum category probability",
+    "tie_break": "stable SHA256('selective-v1|' + opaque unit_id), independent of gold",
+    "risk": "Noul/Choice error rate, Score clinical-level expected MAE",
+    "warning": "No target-risk guarantees or label-optimized threshold; report coverage and denominators"
+  },
+  "cost": "All attempts, each workflow step, conditional review rate, known input/output usage sums and missing-usage counts, successful and failed latency separately",
+  "time_sensitive_tasks": "Preserve original gold and endpoints; report available time audit limits and predefined ICU-equals-ED-exit sensitivity separately, never expose patient outcomes to requests",
+  "intermediate_evidence": "Model predictions, not clinician ground truth; no observation accuracy claims without independent annotation",
+  "historical_data": "Historical raw model results and previously explored subsets retained as secondary comparisons, not independent new tests",
+  "no_training": true,
+  "no_after_results_prompt_selection": true
+}

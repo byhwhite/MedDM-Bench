@@ -1,0 +1,71 @@
+{
+  "sources": {
+    "runs/mm-v3-formal-resume-20261007/selection_registry.json": "9d0660086bc22be2df238e33f539ebbeb7bb4078c575c117f0ef3242126a072a",
+    "staging/v3-mm-20261003/items.jsonl.gz": "f2091d9ffa2ee04f68ccdd76d023d468e1d1bb65e35342580432499bc14b4732",
+    "staging/v3-mm-20261003/gold.jsonl.gz": "6497b989cfbd709d500a1ecc06fdeea79e0998528573d5ef1515a06a324d71c0",
+    "staging/v3-mm-20261003/cases_private.jsonl.gz": "0d6dfd2da133c1067a28b785583f3ce2c00f22348007157999bbe90f3188c52b",
+    "runs/error-calibration-analysis-20261017-v1/oof_predictions.restricted.json": "2f9714e81b5831629538f4ebb4281f0ceac71f10c04db63513ec311e4cc89c05"
+  },
+  "cohort_sha256": "91ce8b2d99239ccac92d3199d578fe21c917fd3b02594fd9b826da9cb0c038a7",
+  "counts": {
+    "ed_critical": {
+      "n": 2088,
+      "patients": 2009,
+      "positive": 1040
+    },
+    "ed_return_72h": {
+      "n": 1053,
+      "patients": 1012,
+      "positive": 526
+    },
+    "inp_death": {
+      "n": 817,
+      "patients": 806,
+      "positive": 409
+    },
+    "inp_icu_after_24h": {
+      "n": 808,
+      "patients": 795,
+      "positive": 399
+    },
+    "cxr_atelectasis": {
+      "n": 272,
+      "patients": 271,
+      "positive": 133
+    },
+    "cxr_cardiomegaly": {
+      "n": 265,
+      "patients": 261,
+      "positive": 131
+    },
+    "cxr_consolidation": {
+      "n": 234,
+      "patients": 231,
+      "positive": 117
+    },
+    "cxr_edema": {
+      "n": 278,
+      "patients": 274,
+      "positive": 139
+    },
+    "cxr_lung_opacity": {
+      "n": 270,
+      "patients": 267,
+      "positive": 134
+    },
+    "cxr_pleural_effusion": {
+      "n": 251,
+      "patients": 250,
+      "positive": 124
+    },
+    "cxr_pneumothorax": {
+      "n": 52,
+      "patients": 52,
+      "positive": 26
+    }
+  },
+  "old_fold_patients": 4220,
+  "new_fold_patients": 434,
+  "seed": 20261109,
+  "fold_policy": "retain all historical risk assignments; deterministic label-independent allocation for additional patients"
+}

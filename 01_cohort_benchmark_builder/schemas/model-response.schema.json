@@ -1,0 +1,129 @@
+{
+  "$defs": {
+    "ChoiceResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "kind": {
+          "const": "choice",
+          "default": "choice",
+          "title": "Kind",
+          "type": "string"
+        },
+        "option_id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "title": "Option Id",
+          "type": "string"
+        },
+        "probabilities": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Probabilities",
+          "type": "object"
+        }
+      },
+      "required": [
+        "option_id"
+      ],
+      "title": "ChoiceResponse",
+      "type": "object"
+    },
+    "NoulResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "noul",
+          "default": "noul",
+          "title": "Kind",
+          "type": "string"
+        },
+        "probability": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Probability",
+          "type": "number"
+        }
+      },
+      "required": [
+        "probability"
+      ],
+      "title": "NoulResponse",
+      "type": "object"
+    },
+    "ScoreResponse": {
+      "additionalProperties": false,
+      "properties": {
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "kind": {
+          "const": "score",
+          "default": "score",
+          "title": "Kind",
+          "type": "string"
+        },
+        "probabilities": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Probabilities",
+          "type": "object"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        }
+      },
+      "required": [
+        "score"
+      ],
+      "title": "ScoreResponse",
+      "type": "object"
+    }
+  },
+  "discriminator": {
+    "mapping": {
+      "choice": "#/$defs/ChoiceResponse",
+      "noul": "#/$defs/NoulResponse",
+      "score": "#/$defs/ScoreResponse"
+    },
+    "propertyName": "kind"
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/ChoiceResponse"
+    },
+    {
+      "$ref": "#/$defs/NoulResponse"
+    },
+    {
+      "$ref": "#/$defs/ScoreResponse"
+    }
+  ]
+}

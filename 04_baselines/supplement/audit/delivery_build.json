@@ -1,0 +1,20 @@
+{
+  "source_latex_sha256": "e036cfdf96c77570a23604725884abab78293044326f0de3f5f7bf870a4a5adc",
+  "run_directory": "<WORK_DIR>/runs/traditional-baselines-20261109-v1",
+  "code_sha256": {
+    "traditional_baselines_common.py": "b823ab87e67cb6850c0544b70c22ad4f793f3f78f530fc66d9206156601578f1",
+    "run_traditional_tabular.py": "6a74f13fa4c8626644ad2ff9391dcbd5767377d18c84809f779d540b3860cbff",
+    "run_traditional_cxr.py": "3202f8c21249c41dc2471bdc20a17aa805fa286e1023034c6c9bb232ba1b2e0b",
+    "score_traditional_baselines.py": "1ac1ad447090cf2c1897e3e432585f627019df7fc52fdf12155c1af53d1dc2de",
+    "traditional_cxr_operating.py": "9ef5758fe18fd3ea739eae96e69e0fdb130d76706f8e84931f2f4d16b5575376",
+    "verify_traditional_baselines.py": "391c6bdc21564a7322041943ad1b49dc827f6f97bb3d3e41ea445e670cb6156d",
+    "package_traditional_baselines.py": "2d8bebda02c5075f572c1e0c1d2f39ef4c0ce2ee142f32a0b9a37548448eb997"
+  },
+  "completed_scope": [
+    "LR_four_risks",
+    "CatBoost_four_risks",
+    "DenseNet121_CheXpert_seven_findings",
+    "CART_ED_critical"
+  ],
+  "patient_level_data_in_package": false
+}

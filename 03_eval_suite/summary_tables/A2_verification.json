@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "runs/medical-specialist-eval-20261102-v1/reference/manifest.json": {
+      "sha256": "e8267e07adbf797be979a8268332a45547ceff1e8f67e5921d79f584b0a25260",
+      "bytes": 36181,
+      "verified_prior_pin": false
+    },
+    "runs/mm-v3-formal-resume-20261007/selection_registry.json": {
+      "sha256": "9d0660086bc22be2df238e33f539ebbeb7bb4078c575c117f0ef3242126a072a",
+      "bytes": 2232192,
+      "verified_prior_pin": true
+    },
+    "staging/v3-mm-20261003/gold.jsonl.gz": {
+      "sha256": "6497b989cfbd709d500a1ecc06fdeea79e0998528573d5ef1515a06a324d71c0",
+      "bytes": 530944,
+      "verified_prior_pin": true
+    },
+    "runs/paper-scoring-sources-v1/source_inventory.csv": {
+      "sha256": "901da5d4a62bb681615f0d7ffa0fafbb95e6ad0eb0777045841d9d1954ebd189",
+      "bytes": 86402,
+      "verified_prior_pin": true
+    },
+    "runs/jev114-result-integration-20261015-v1/arms/jev114-reading_deepseek/predictions.json": {
+      "sha256": "0ccd3c0009f7f337256c5e49d8d9f5fd2c168341c33c65c70cdcc52557e20d76",
+      "bytes": 1328054,
+      "verified_prior_pin": true
+    },
+    "runs/jev114-result-integration-20261015-v1/arms/jev114-reading_gemini/predictions.json": {
+      "sha256": "29acbe44214c68e6274f7ac3b692a2fffe3a670d83c7a13743a286acc586da8d",
+      "bytes": 1328625,
+      "verified_prior_pin": true
+    },
+    "runs/jev114-result-integration-20261015-v1/arms/jev114-reading_glm/predictions.json": {
+      "sha256": "b1b30ed1d8f84ac01ce6b174dfcffa8bee752fc1762be5fa21535b0eb6b9c6ea",
+      "bytes": 1328209,
+      "verified_prior_pin": true
+    },
+    "runs/jev114-result-integration-20261015-v1/arms/jev114-reading_gpt/predictions.json": {
+      "sha256": "08f4ce3042c3391c42f4527eb986cf983a2e69c552a1df4cddf72ea995c12e24",
+      "bytes": 1328434,
+      "verified_prior_pin": true
+    },
+    "runs/all-model-result-integration-20261015-v1/arms/microsoft-decision1-reading_deepseek/predictions.json": {
+      "sha256": "0b83d06b5c18584380ad5df25bfe999631b8a2d1860d11549364d07dca2c5cc9",
+      "bytes": 1719782,
+      "verified_prior_pin": true
+    },
+    "runs/all-model-result-integration-20261015-v1/arms/microsoft-decision1-reading_gemini/predictions.json": {
+      "sha256": "e9149699ffc645f90f56a1eb05a7fde638cee19444f24d018f88ecd4f4e9e4da",
+      "bytes": 1719656,
+      "verified_prior_pin": true
+    },
+    "runs/all-model-result-integration-20261015-v1/arms/microsoft-decision1-reading_glm/predictions.json": {
+      "sha256": "0c491776d39972f79d468eb47b32805f6520138fc30d2a6d5f0a7709f68ed3ed",
+      "bytes": 1719649,
+      "verified_prior_pin": true
+    },
+    "runs/all-model-result-integration-20261015-v1/arms/microsoft-decision1-reading_gpt/predictions.json": {
+      "sha256": "3c97726a29da048a761412b2b2f8b2c7687d60df907a591b99c44d20af8bcfb5",
+      "bytes": 1720282,
+      "verified_prior_pin": true
+    },
+    "runs/jev-final-gap-acceptance-20261012-4bk72z2x/final-v2/arms/mm-jev-reading-deepseek/predictions.json": {
+      "sha256": "eaaf768ba8e8c360d26dbf3d2a11a8c94b8780afd2d4215bba09badc9207531b",
+      "bytes": 959051,
+      "verified_prior_pin": true
+    },
+    "runs/jev-final-gap-acceptance-20261012-4bk72z2x/final-v2/arms/mm-jev-reading-gemini/predictions.json": {
+      "sha256": "6bc587d0737380b612f27a18cc8efab8eaa8a599a22f3af26d260d228f25906a",
+      "bytes": 962614,
+      "verified_prior_pin": true
+    },
+    "runs/jev-final-gap-acceptance-20261012-4bk72z2x/final-v2/arms/mm-jev-reading-glm/predictions.json": {
+      "sha256": "571955b289e78305223e2dce870e95a8895b5565dd57fe6afc650762c3b9a38e",
+      "bytes": 962840,
+      "verified_prior_pin": true
+    },
+    "runs/jev-final-gap-acceptance-20261012-4bk72z2x/final-v2/arms/mm-jev-reading-gpt/predictions.json": {
+      "sha256": "21dc972043f75e4269d3a4d736478f837a489afbe69434a79415243d6afbe0ae",
+      "bytes": 963229,
+      "verified_prior_pin": true
+    },
+    "runs/error-calibration-analysis-20261017-v1/oof_predictions.restricted.json": {
+      "sha256": "2f9714e81b5831629538f4ebb4281f0ceac71f10c04db63513ec311e4cc89c05",
+      "bytes": 2711428,
+      "verified_prior_pin": false
+    },
+    "reports/additional_analysis_20261105/A2_variance_decomposition.csv": {
+      "sha256": "e98056020c97a721374213182d81806f985a0e850095cd64ee13215bec6b62b9",
+      "bytes": 24309
+    }
+  },
+  "historical_raw_rows_reproduced": 24,
+  "grid_records": 6663,
+  "outputs_per_grid_record": 12,
+  "bootstrap_replicates": 2000,
+  "bootstrap_conditions_on_fitted_oof_maps": true,
+  "exact_logit_without_clipping": true
+}

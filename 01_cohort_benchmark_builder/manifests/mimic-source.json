@@ -1,0 +1,437 @@
+{
+  "entries": [
+    {
+      "mtime_ns": 1728913193000000000,
+      "relative_path": "CHANGELOG.txt",
+      "sha256": null,
+      "size_bytes": 15199
+    },
+    {
+      "mtime_ns": 1728913194000000000,
+      "relative_path": "LICENSE.txt",
+      "sha256": null,
+      "size_bytes": 2518
+    },
+    {
+      "mtime_ns": 1728913194000000000,
+      "relative_path": "SHA256SUMS.txt",
+      "sha256": null,
+      "size_bytes": 2884
+    },
+    {
+      "mtime_ns": 1722070948000000000,
+      "relative_path": "hosp/admissions.csv.gz",
+      "sha256": null,
+      "size_bytes": 19928140
+    },
+    {
+      "mtime_ns": 1722072471000000000,
+      "relative_path": "hosp/d_hcpcs.csv.gz",
+      "sha256": null,
+      "size_bytes": 427554
+    },
+    {
+      "mtime_ns": 1722072562000000000,
+      "relative_path": "hosp/d_icd_diagnoses.csv.gz",
+      "sha256": null,
+      "size_bytes": 876360
+    },
+    {
+      "mtime_ns": 1722070897000000000,
+      "relative_path": "hosp/d_icd_procedures.csv.gz",
+      "sha256": null,
+      "size_bytes": 589186
+    },
+    {
+      "mtime_ns": 1728913361000000000,
+      "relative_path": "hosp/d_labitems.csv.gz",
+      "sha256": null,
+      "size_bytes": 13169
+    },
+    {
+      "mtime_ns": 1728913387000000000,
+      "relative_path": "hosp/diagnoses_icd.csv.gz",
+      "sha256": null,
+      "size_bytes": 33564802
+    },
+    {
+      "mtime_ns": 1728913368000000000,
+      "relative_path": "hosp/drgcodes.csv.gz",
+      "sha256": null,
+      "size_bytes": 9743908
+    },
+    {
+      "mtime_ns": 1722071568000000000,
+      "relative_path": "hosp/emar.csv.gz",
+      "sha256": null,
+      "size_bytes": 811305629
+    },
+    {
+      "mtime_ns": 1722070896000000000,
+      "relative_path": "hosp/emar_detail.csv.gz",
+      "sha256": null,
+      "size_bytes": 748158322
+    },
+    {
+      "mtime_ns": 1722072932000000000,
+      "relative_path": "hosp/hcpcsevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 2162335
+    },
+    {
+      "mtime_ns": 1728913514000000000,
+      "relative_path": "hosp/index.html",
+      "sha256": null,
+      "size_bytes": 2907
+    },
+    {
+      "mtime_ns": 1728915365000000000,
+      "relative_path": "hosp/labevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 2592909134
+    },
+    {
+      "mtime_ns": 1728913513000000000,
+      "relative_path": "hosp/microbiologyevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 117644075
+    },
+    {
+      "mtime_ns": 1728913422000000000,
+      "relative_path": "hosp/omr.csv.gz",
+      "sha256": null,
+      "size_bytes": 44069351
+    },
+    {
+      "mtime_ns": 1722071596000000000,
+      "relative_path": "hosp/patients.csv.gz",
+      "sha256": null,
+      "size_bytes": 2835586
+    },
+    {
+      "mtime_ns": 1722072050000000000,
+      "relative_path": "hosp/pharmacy.csv.gz",
+      "sha256": null,
+      "size_bytes": 525708076
+    },
+    {
+      "mtime_ns": 1722072559000000000,
+      "relative_path": "hosp/poe.csv.gz",
+      "sha256": null,
+      "size_bytes": 666594177
+    },
+    {
+      "mtime_ns": 1722072381000000000,
+      "relative_path": "hosp/poe_detail.csv.gz",
+      "sha256": null,
+      "size_bytes": 55267894
+    },
+    {
+      "mtime_ns": 1722072930000000000,
+      "relative_path": "hosp/prescriptions.csv.gz",
+      "sha256": null,
+      "size_bytes": 606298611
+    },
+    {
+      "mtime_ns": 1722072477000000000,
+      "relative_path": "hosp/procedures_icd.csv.gz",
+      "sha256": null,
+      "size_bytes": 7777324
+    },
+    {
+      "mtime_ns": 1722072560000000000,
+      "relative_path": "hosp/provider.csv.gz",
+      "sha256": null,
+      "size_bytes": 127330
+    },
+    {
+      "mtime_ns": 1731060913000000000,
+      "relative_path": "hosp/readme.txt",
+      "sha256": null,
+      "size_bytes": 44
+    },
+    {
+      "mtime_ns": 1722071603000000000,
+      "relative_path": "hosp/services.csv.gz",
+      "sha256": null,
+      "size_bytes": 8569241
+    },
+    {
+      "mtime_ns": 1728913405000000000,
+      "relative_path": "hosp/transfers.csv.gz",
+      "sha256": null,
+      "size_bytes": 46185771
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "hosp/\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    },
+    {
+      "mtime_ns": 1722070263000000000,
+      "relative_path": "icu/caregiver.csv.gz",
+      "sha256": null,
+      "size_bytes": 41566
+    },
+    {
+      "mtime_ns": 1722072339000000000,
+      "relative_path": "icu/chartevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 3502392765
+    },
+    {
+      "mtime_ns": 1722069818000000000,
+      "relative_path": "icu/d_items.csv.gz",
+      "sha256": null,
+      "size_bytes": 58741
+    },
+    {
+      "mtime_ns": 1722070263000000000,
+      "relative_path": "icu/datetimeevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 63481196
+    },
+    {
+      "mtime_ns": 1728913895000000000,
+      "relative_path": "icu/icustays.csv.gz",
+      "sha256": null,
+      "size_bytes": 3342355
+    },
+    {
+      "mtime_ns": 1722069815000000000,
+      "relative_path": "icu/index.html",
+      "sha256": null,
+      "size_bytes": 1336
+    },
+    {
+      "mtime_ns": 1722069814000000000,
+      "relative_path": "icu/ingredientevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 311642048
+    },
+    {
+      "mtime_ns": 1722070211000000000,
+      "relative_path": "icu/inputevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 401088206
+    },
+    {
+      "mtime_ns": 1722069881000000000,
+      "relative_path": "icu/outputevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 49307639
+    },
+    {
+      "mtime_ns": 1722069840000000000,
+      "relative_path": "icu/procedureevents.csv.gz",
+      "sha256": null,
+      "size_bytes": 24096834
+    },
+    {
+      "mtime_ns": 1731060913000000000,
+      "relative_path": "icu/readme.txt",
+      "sha256": null,
+      "size_bytes": 44
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "icu/\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    },
+    {
+      "mtime_ns": 1728913193000000000,
+      "relative_path": "index.html",
+      "sha256": null,
+      "size_bytes": 789
+    },
+    {
+      "mtime_ns": 1669093776000000000,
+      "relative_path": "mimic-iv-2.2-ed/LICENSE.txt",
+      "sha256": null,
+      "size_bytes": 2518
+    },
+    {
+      "mtime_ns": 1672908346000000000,
+      "relative_path": "mimic-iv-2.2-ed/README.txt",
+      "sha256": null,
+      "size_bytes": 6411
+    },
+    {
+      "mtime_ns": 1672931700000000000,
+      "relative_path": "mimic-iv-2.2-ed/SHA256SUMS.txt",
+      "sha256": null,
+      "size_bytes": 653
+    },
+    {
+      "mtime_ns": 1672931118000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/diagnosis.csv.gz",
+      "sha256": null,
+      "size_bytes": 12630476
+    },
+    {
+      "mtime_ns": 1672930086000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/edstays.csv.gz",
+      "sha256": null,
+      "size_bytes": 10267347
+    },
+    {
+      "mtime_ns": 1672909146000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/medrecon.csv.gz",
+      "sha256": null,
+      "size_bytes": 47224278
+    },
+    {
+      "mtime_ns": 1672909146000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/pyxis.csv.gz",
+      "sha256": null,
+      "size_bytes": 17122199
+    },
+    {
+      "mtime_ns": 1689499032000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/readme.txt",
+      "sha256": null,
+      "size_bytes": 0
+    },
+    {
+      "mtime_ns": 1672909148000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/triage.csv.gz",
+      "sha256": null,
+      "size_bytes": 9947036
+    },
+    {
+      "mtime_ns": 1672909148000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/vitalsign.csv.gz",
+      "sha256": null,
+      "size_bytes": 24777939
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    },
+    {
+      "mtime_ns": 1733274262000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/\u5fae\u4fe1\u53f7idata01.jpg",
+      "sha256": null,
+      "size_bytes": 277009
+    },
+    {
+      "mtime_ns": 1733274963000000000,
+      "relative_path": "mimic-iv-2.2-ed/ed/\u6570\u636e\u6280\u672f\u6dd8\u5b9d\u5e97.url",
+      "sha256": null,
+      "size_bytes": 116
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "mimic-iv-2.2-ed/\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    },
+    {
+      "mtime_ns": 1733274262000000000,
+      "relative_path": "mimic-iv-2.2-ed/\u5fae\u4fe1\u53f7idata01.jpg",
+      "sha256": null,
+      "size_bytes": 277009
+    },
+    {
+      "mtime_ns": 1733274963000000000,
+      "relative_path": "mimic-iv-2.2-ed/\u6570\u636e\u6280\u672f\u6dd8\u5b9d\u5e97.url",
+      "sha256": null,
+      "size_bytes": 116
+    },
+    {
+      "mtime_ns": 1789356341176024906,
+      "relative_path": "mimic-iv-2.2-ed.7z",
+      "sha256": null,
+      "size_bytes": 122208865
+    },
+    {
+      "mtime_ns": 1672930462000000000,
+      "relative_path": "mimic-iv-2.2-note/LICENSE.txt",
+      "sha256": null,
+      "size_bytes": 2518
+    },
+    {
+      "mtime_ns": 1672968676000000000,
+      "relative_path": "mimic-iv-2.2-note/SHA256SUMS.txt",
+      "sha256": null,
+      "size_bytes": 439
+    },
+    {
+      "mtime_ns": 1668732496000000000,
+      "relative_path": "mimic-iv-2.2-note/note/discharge.csv.gz",
+      "sha256": null,
+      "size_bytes": 1139207929
+    },
+    {
+      "mtime_ns": 1666926776000000000,
+      "relative_path": "mimic-iv-2.2-note/note/discharge_detail.csv.gz",
+      "sha256": null,
+      "size_bytes": 1409122
+    },
+    {
+      "mtime_ns": 1666926776000000000,
+      "relative_path": "mimic-iv-2.2-note/note/radiology.csv.gz",
+      "sha256": null,
+      "size_bytes": 781830996
+    },
+    {
+      "mtime_ns": 1666926776000000000,
+      "relative_path": "mimic-iv-2.2-note/note/radiology_detail.csv.gz",
+      "sha256": null,
+      "size_bytes": 39029846
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "mimic-iv-2.2-note/note/\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    },
+    {
+      "mtime_ns": 1733274262000000000,
+      "relative_path": "mimic-iv-2.2-note/note/\u5fae\u4fe1\u53f7idata01.jpg",
+      "sha256": null,
+      "size_bytes": 277009
+    },
+    {
+      "mtime_ns": 1733274963000000000,
+      "relative_path": "mimic-iv-2.2-note/note/\u6570\u636e\u6280\u672f\u6dd8\u5b9d\u5e97.url",
+      "sha256": null,
+      "size_bytes": 116
+    },
+    {
+      "mtime_ns": 1789356350671809722,
+      "relative_path": "mimic-iv-2.2-note.7z",
+      "sha256": null,
+      "size_bytes": 1960371538
+    },
+    {
+      "mtime_ns": 1789356366287670982,
+      "relative_path": "mimic-iv-3.1.7z",
+      "sha256": null,
+      "size_bytes": 10474847554
+    },
+    {
+      "mtime_ns": 1731060913000000000,
+      "relative_path": "readme.txt",
+      "sha256": null,
+      "size_bytes": 44
+    },
+    {
+      "mtime_ns": 1728361767000000000,
+      "relative_path": "\u5728\u7ebf\u4f7f\u7528\u6559\u7a0b.url",
+      "sha256": null,
+      "size_bytes": 138
+    }
+  ],
+  "file_count": 71,
+  "generated_at": "2026-09-22T16:43:14.125022+00:00",
+  "manifest_sha256": "55b076dc94981016505a7142909bbe6bc55d3b55a1e2930c03a3863b510aa491",
+  "schema_version": "1.0.0",
+  "source_name": "MIMIC",
+  "source_root": "<MIMIC_ROOT>",
+  "total_bytes": 25297952957
+}

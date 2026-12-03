@@ -1,0 +1,38 @@
+\section{Controlled Evaluation Protocols}
+Figure~\ref{fig:protocol} connects direct evaluation, module comparison, and evidence intervention through the same case and answer interface.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.93\textwidth]{figures/fig2.pdf}
+\caption{\textbf{Evaluation pipeline.} Public questions and case tasks share an answer-space interface. Direct case inputs use text, text plus image, or text plus real report. Image-only readers produce frozen interpretations, which are paired with clinical context and the question for downstream decision models. Evidence interventions change the image or report while preserving the case question. Task-level metrics, setting and organ strata, reader--decision comparisons, and evidence responses provide complementary analyses. The expanded image comparison includes JEV-1.14, four general VLMs, and two medical VLMs; the reader and intervention studies retain their original model cohorts.}
+\label{fig:protocol}
+\end{figure*}
+\subsection{Direct evaluation and frozen readers}
+Let $c,I,R,q$ denote clinical context, image, real report, and question, and let $\mathcal{A}_q$ be the answer space. Decision models return candidate probabilities, and VLMs are prompted to return the same structure. Direct conditions are
+\begin{equation}
+x_{\rm text}=(c,q),\quad x_{\rm image}=(c,I,q),\quad x_{\rm report}=(c,R,q).
+\end{equation}
+The question and answer space remain unchanged. Text provides the clinical-context reference; image inputs add visual evidence; reports provide its textual interpretation. For finding tasks, the real-report condition measures reconstruction of report-derived information. Condition-specific time filtering leaves 10,020 report records and 10,021 records for the other inputs. Cross-condition comparisons use jointly valid records.
+
+For modular evaluation, reader $r$ first produces $z_r=r(I)$, and the decision model receives $(c,z_r,q)$. Readers see the image alone and return 14 independent CheXpert-style finding probabilities and a short impression. Each case's interpretation is generated once per reader and frozen across tasks and downstream models. The downstream prompt marks it as an automatic image interpretation.
+
+Four readers and three decision models form twelve combinations. Holding the reader fixed isolates downstream comparison under the same interpretation; holding the decision model fixed compares alternative upstream interpretations. We verified semantic identity of the clinical context, frozen interpretation, and question between JEV-1.14 and Microsoft decision-1. JEV-1.13 uses the historical reader batch. Paired text, native-image, and reader conditions also compare direct and modular evidence interfaces on the same cases.
+
+\subsection{Within-case evidence intervention}
+On the eight finding tasks, we retain the question, clinical context, and recipient label while making four paired comparisons:
+\begin{enumerate}
+\item \textbf{Add the image:} text versus text with the original radiograph measures visual-information gain.
+\item \textbf{Remove image content:} replace the radiograph with a constant-gray image while retaining the image-input interface.
+\item \textbf{Substitute the image:} use a different patient's opposite-label image from the same finding task.
+\item \textbf{Introduce conflicting text:} retain the original image and add complete Findings and Impression from an opposite-label case of the same task.
+\end{enumerate}
+We report paired AUROC differences, probability changes, and answer flips. For image substitution, donor-label scoring also describes the direction of prediction following. All five intervention models complete 1,863 finding records across every condition, yielding a fixed paired analysis set.
+
+\subsection{Metrics, support, and stratification}
+Binary tasks use AUROC for ranking and Brier for probability error. Public questions and disposition use primary-label accuracy; ESI uses the MAE of the distribution's expected clinical level:
+\begin{equation}
+\mathrm{BS}=\frac{1}{N}\sum_i(p_i-y_i)^2,\qquad
+\widehat{s}_i=\sum_{k=1}^5 k p_{ik}.
+\end{equation}
+Choice tasks retain their legal answer spaces. Complete, finite probability vectors satisfying the scoring rules are normalized for probability metrics; ESI is mapped to clinical levels 1--5. Comparisons use the intersection of valid records for the specified models, task, and metric, and report that denominator.
+
+Task-level results are further stratified by ED versus inpatient setting and by organ-system case group. Paired input comparisons control the case, and paired downstream comparisons control the reader. We use 2,000 patient-cluster paired bootstrap replicates for reported 95\% difference intervals; public questions are clustered by source record. Stratified analyses report descriptive point estimates. Supplementary Secs.~G and L give the full definitions and group counts.

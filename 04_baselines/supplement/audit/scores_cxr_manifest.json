@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "runs/medical-specialist-eval-20261102-v1/reference/features.jsonl.gz": "5720829e1dcfa51d5942c789d71b3452fda14b5b5b49fee418703d8a335c1fc8",
+    "runs/medical-specialist-eval-20261102-v1/results/Lingshu-32B/scoring_features.jsonl.gz": "b899a22335d9964c039abc9350f3caa551ceb131e2728916645dd8d44cfccaa6",
+    "runs/medical-specialist-eval-20261102-v1/results/HuatuoGPT-Vision-34B/scoring_features.jsonl.gz": "b297ac9808c42411ab6cb942d5e040da6c1f1f3b69369050911c291769af474e",
+    "runs/traditional-baselines-20261109-v1/cxr/predictions.restricted.json": "3e7a686f5ce42e9b0704f7d1b2accbc9fdca52b1d0736e6f987553e34c6bcb09",
+    "runs/reader-alignment-20261010/gpt/readings.json": "b60c82c643c964e9379db54719153729fa216ca9df877c093f2b599abbfa2928",
+    "runs/reader-alignment-20261010/gemini/readings.json": "53de16dc0de346186bc219b116ab008873626354bc2df974f404b211dcc283b1",
+    "runs/reader-alignment-20261010/deepseek/readings.json": "186755a0632fe833c025839573dd97194ceab5328e73e22b2d0e9163eb4645e4",
+    "runs/reader-alignment-20261010/glm/readings.json": "b343e834203ff512b6fd00a72501b7c1ef73666518a65bc739bdb6003c89aefd"
+  },
+  "bootstrap": 2000,
+  "seed": 20261109,
+  "interval": "patient-cluster paired percentile; fitted OOF predictions held fixed; no multiplicity correction",
+  "metric_rows": 588,
+  "paired_rows": 252
+}

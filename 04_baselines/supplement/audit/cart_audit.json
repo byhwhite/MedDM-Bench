@@ -1,0 +1,43 @@
+{
+  "complete": 2054,
+  "missing": 34,
+  "folds": [
+    {
+      "fold": 0,
+      "train_n": 1671,
+      "test_n": 383,
+      "slope": 0.11286952641046254,
+      "intercept": -0.8406584177685996
+    },
+    {
+      "fold": 1,
+      "train_n": 1615,
+      "test_n": 439,
+      "slope": 0.10824296415680293,
+      "intercept": -0.8153476589380908
+    },
+    {
+      "fold": 2,
+      "train_n": 1641,
+      "test_n": 413,
+      "slope": 0.11831947463307835,
+      "intercept": -0.8827709033589981
+    },
+    {
+      "fold": 3,
+      "train_n": 1642,
+      "test_n": 412,
+      "slope": 0.11494591803891592,
+      "intercept": -0.8463763725931186
+    },
+    {
+      "fold": 4,
+      "train_n": 1647,
+      "test_n": 407,
+      "slope": 0.12488313639774777,
+      "intercept": -0.9190595159979004
+    }
+  ],
+  "missing_ids_sha256": "8081868d3800b99186cacc0adcc80cb53e356275309ede198a138fa906b5b4bf",
+  "definition_source": "nliulab/mimic4ed-benchmark@091ed6f7ee6b94437766044cd38672fcdc504f52/Benchmark_scripts/helpers.py#add_score_CART"
+}

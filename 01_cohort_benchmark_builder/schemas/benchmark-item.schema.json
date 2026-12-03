@@ -1,0 +1,440 @@
+{
+  "$defs": {
+    "ChoiceCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "choice",
+          "default": "choice",
+          "title": "Kind",
+          "type": "string"
+        },
+        "options": {
+          "items": {
+            "$ref": "#/$defs/ChoiceOption"
+          },
+          "maxItems": 20,
+          "minItems": 2,
+          "title": "Options",
+          "type": "array"
+        }
+      },
+      "required": [
+        "instructions",
+        "options"
+      ],
+      "title": "ChoiceCriteria",
+      "type": "object"
+    },
+    "ChoiceOption": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "label"
+      ],
+      "title": "ChoiceOption",
+      "type": "object"
+    },
+    "ClinicalScenario": {
+      "enum": [
+        "acs",
+        "stroke",
+        "sepsis",
+        "adverse_drug_event"
+      ],
+      "title": "ClinicalScenario",
+      "type": "string"
+    },
+    "Difficulty": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "GoldGrade": {
+      "enum": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "title": "GoldGrade",
+      "type": "string"
+    },
+    "ItemMetadata": {
+      "additionalProperties": false,
+      "properties": {
+        "cluster_id": {
+          "maxLength": 128,
+          "minLength": 16,
+          "pattern": "^[a-zA-Z0-9_.-]+$",
+          "title": "Cluster Id",
+          "type": "string"
+        },
+        "difficulty": {
+          "$ref": "#/$defs/Difficulty"
+        },
+        "generation_method": {
+          "default": "deterministic",
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Generation Method",
+          "type": "string"
+        },
+        "gold_grade": {
+          "$ref": "#/$defs/GoldGrade"
+        },
+        "provenance_ref": {
+          "maxLength": 128,
+          "minLength": 16,
+          "pattern": "^[a-zA-Z0-9_.-]+$",
+          "title": "Provenance Ref",
+          "type": "string"
+        },
+        "quality_score": {
+          "default": 1.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Quality Score",
+          "type": "number"
+        },
+        "reviewed": {
+          "default": false,
+          "title": "Reviewed",
+          "type": "boolean"
+        },
+        "scenarios": {
+          "items": {
+            "$ref": "#/$defs/ClinicalScenario"
+          },
+          "maxItems": 20,
+          "title": "Scenarios",
+          "type": "array"
+        },
+        "secondary_categories": {
+          "items": {
+            "$ref": "#/$defs/SecondaryCategory"
+          },
+          "maxItems": 10,
+          "title": "Secondary Categories",
+          "type": "array"
+        },
+        "source_family": {
+          "$ref": "#/$defs/SourceFamily"
+        },
+        "source_year": {
+          "anyOf": [
+            {
+              "maximum": 2200,
+              "minimum": 1800,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Year"
+        },
+        "tags": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Tags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_family",
+        "difficulty",
+        "gold_grade",
+        "provenance_ref",
+        "cluster_id"
+      ],
+      "title": "ItemMetadata",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "NoulCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Condition",
+          "type": "string"
+        },
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "noul",
+          "default": "noul",
+          "title": "Kind",
+          "type": "string"
+        },
+        "no_means": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "No Means",
+          "type": "string"
+        },
+        "yes_means": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Yes Means",
+          "type": "string"
+        }
+      },
+      "required": [
+        "instructions",
+        "condition",
+        "yes_means",
+        "no_means"
+      ],
+      "title": "NoulCriteria",
+      "type": "object"
+    },
+    "OrganSystem": {
+      "enum": [
+        "cardiovascular",
+        "respiratory",
+        "gastrointestinal",
+        "hepatobiliary",
+        "pancreatic",
+        "renal",
+        "urinary",
+        "reproductive_obstetric",
+        "neurologic",
+        "endocrine_metabolic",
+        "hematologic",
+        "immune_rheumatologic",
+        "musculoskeletal",
+        "dermatologic",
+        "ophthalmic",
+        "otolaryngologic_oral"
+      ],
+      "title": "OrganSystem",
+      "type": "string"
+    },
+    "Primitive": {
+      "enum": [
+        "choice",
+        "noul",
+        "score"
+      ],
+      "title": "Primitive",
+      "type": "string"
+    },
+    "ScoreCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "score",
+          "default": "score",
+          "title": "Kind",
+          "type": "string"
+        },
+        "levels": {
+          "items": {
+            "$ref": "#/$defs/ScoreLevel"
+          },
+          "maxItems": 10,
+          "minItems": 2,
+          "title": "Levels",
+          "type": "array"
+        }
+      },
+      "required": [
+        "instructions",
+        "levels"
+      ],
+      "title": "ScoreCriteria",
+      "type": "object"
+    },
+    "ScoreLevel": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "label": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "value",
+        "label",
+        "description"
+      ],
+      "title": "ScoreLevel",
+      "type": "object"
+    },
+    "SecondaryCategory": {
+      "enum": [
+        "infection",
+        "oncology",
+        "psychiatric",
+        "icu"
+      ],
+      "title": "SecondaryCategory",
+      "type": "string"
+    },
+    "SourceFamily": {
+      "enum": [
+        "mimic",
+        "pmc_patients",
+        "other"
+      ],
+      "title": "SourceFamily",
+      "type": "string"
+    },
+    "TaskType": {
+      "enum": [
+        "screening_risk",
+        "diagnosis",
+        "differential_diagnosis",
+        "investigation_interpretation",
+        "treatment_procedure",
+        "medication",
+        "adverse_event_complication",
+        "prognosis_outcome",
+        "follow_up_recurrence"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Public benchmark item. Gold answers and raw source identifiers are forbidden here.",
+  "properties": {
+    "criteria": {
+      "discriminator": {
+        "mapping": {
+          "choice": "#/$defs/ChoiceCriteria",
+          "noul": "#/$defs/NoulCriteria",
+          "score": "#/$defs/ScoreCriteria"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/ChoiceCriteria"
+        },
+        {
+          "$ref": "#/$defs/NoulCriteria"
+        },
+        {
+          "$ref": "#/$defs/ScoreCriteria"
+        }
+      ],
+      "title": "Criteria"
+    },
+    "item_id": {
+      "maxLength": 128,
+      "minLength": 8,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$",
+      "title": "Item Id",
+      "type": "string"
+    },
+    "metadata": {
+      "$ref": "#/$defs/ItemMetadata"
+    },
+    "organ": {
+      "$ref": "#/$defs/OrganSystem"
+    },
+    "primitive": {
+      "$ref": "#/$defs/Primitive"
+    },
+    "question": {
+      "maxLength": 8000,
+      "minLength": 1,
+      "title": "Question",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "state": {
+      "additionalProperties": {
+        "$ref": "#/$defs/JsonValue"
+      },
+      "title": "State",
+      "type": "object"
+    },
+    "task_type": {
+      "$ref": "#/$defs/TaskType"
+    }
+  },
+  "required": [
+    "item_id",
+    "primitive",
+    "organ",
+    "task_type",
+    "question",
+    "state",
+    "criteria",
+    "metadata"
+  ],
+  "title": "BenchmarkItem",
+  "type": "object"
+}

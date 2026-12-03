@@ -1,0 +1,8 @@
+# CPython==3.10.14；使用独立、预先准备的可信环境，不修改共享环境。
+pydantic==2.11.10
+pydantic-core==2.33.2
+annotated-types==0.7.0
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+orjson==3.11.9
+Pillow==10.2.0

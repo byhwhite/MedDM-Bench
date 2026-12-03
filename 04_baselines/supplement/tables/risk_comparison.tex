@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Four risk tasks on the original Table 2a common supports (2074, 1044, 811, 804). Cells: AUROC / Brier. LR and CatBoost are task-supervised, patient-grouped five-fold OOF references; the other rows are frozen-model direct clinical-text inference. No hyperparameter selection uses held-out patients.}
+\label{tab:baseline_risk}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrr}
+\toprule
+Model & ED critical & 72h return & In-hospital death & ICU after 24h \\
+\midrule
+Microsoft decision-1 & 0.754 / 0.450 & 0.549 / 0.441 & 0.830 / 0.333 & 0.655 / 0.405 \\
+JEV-1.13 & 0.757 / 0.317 & 0.573 / 0.350 & 0.882 / 0.201 & 0.693 / 0.274 \\
+JEV-1.14 & 0.763 / 0.315 & 0.577 / 0.331 & 0.881 / 0.190 & 0.698 / 0.275 \\
+GPT-6.1-sol & 0.800 / 0.381 & 0.594 / 0.431 & 0.918 / 0.290 & 0.756 / 0.377 \\
+Gemini-3.5-Flash & 0.770 / 0.327 & 0.541 / 0.440 & 0.894 / 0.243 & 0.676 / 0.345 \\
+DeepSeek-V4.1-Flash & 0.758 / 0.344 & 0.562 / 0.395 & 0.879 / 0.295 & 0.650 / 0.361 \\
+GLM-5.3-FlashX & 0.767 / 0.295 & 0.587 / 0.393 & 0.879 / 0.257 & 0.664 / 0.320 \\
+Lingshu-32B & 0.628 / 0.314 & 0.521 / 0.382 & 0.708 / 0.324 & 0.548 / 0.361 \\
+HuatuoGPT-Vision-34B & 0.510 / 0.487 & 0.515 / 0.484 & -- & -- \\
+LR & 0.789 / 0.188 & 0.582 / 0.252 & 0.872 / 0.159 & 0.706 / 0.259 \\
+CatBoost & 0.805 / 0.180 & 0.582 / 0.255 & 0.905 / 0.124 & 0.736 / 0.210 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

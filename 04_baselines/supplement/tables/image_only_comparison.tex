@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Matched image-only comparison against frozen readers, using all seven finding-task cohorts (272, 265, 234, 278, 270, 251, 52). Cells: AUROC / Brier. Raw sigmoid classifier output is not remapped with XRV operating thresholds.}
+\label{tab:baseline_image_only}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Atelectasis & Cardiomegaly & Consolidation & Edema & Lung Opacity & Effusion & Pneumothorax \\
+\midrule
+DenseNet121-CheXpert & 0.881 / 0.141 & 0.902 / 0.131 & 0.902 / 0.212 & 0.955 / 0.105 & 0.785 / 0.192 & 0.904 / 0.124 & 0.749 / 0.465 \\
+GPT-reader & 0.898 / 0.130 & 0.927 / 0.137 & 0.941 / 0.193 & 0.979 / 0.257 & 0.859 / 0.164 & 0.948 / 0.162 & 0.772 / 0.291 \\
+Gemini-reader & 0.859 / 0.192 & 0.877 / 0.150 & 0.895 / 0.198 & 0.960 / 0.192 & 0.801 / 0.210 & 0.899 / 0.159 & 0.799 / 0.354 \\
+DeepSeek-reader & 0.809 / 0.243 & 0.796 / 0.212 & 0.826 / 0.226 & 0.920 / 0.191 & 0.739 / 0.237 & 0.811 / 0.218 & 0.680 / 0.465 \\
+GLM-reader & 0.893 / 0.154 & 0.882 / 0.180 & 0.894 / 0.179 & 0.960 / 0.262 & 0.805 / 0.184 & 0.888 / 0.230 & 0.706 / 0.364 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,489 @@
+{
+  "$defs": {
+    "ChoiceCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "choice",
+          "default": "choice",
+          "title": "Kind",
+          "type": "string"
+        },
+        "options": {
+          "items": {
+            "$ref": "#/$defs/ChoiceOption"
+          },
+          "maxItems": 20,
+          "minItems": 2,
+          "title": "Options",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "instructions",
+        "options"
+      ],
+      "title": "ChoiceCriteria",
+      "type": "object"
+    },
+    "ChoiceOption": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "maxLength": 80,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "description"
+      ],
+      "title": "ChoiceOption",
+      "type": "object"
+    },
+    "ClinicalScenario": {
+      "enum": [
+        "acs",
+        "stroke",
+        "sepsis",
+        "adverse_drug_event"
+      ],
+      "title": "ClinicalScenario",
+      "type": "string"
+    },
+    "Difficulty": {
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "EventSegment": {
+      "additionalProperties": false,
+      "description": "Canonical source-grounded event segment used by all structuring modes.",
+      "properties": {
+        "sequence": {
+          "maximum": 50,
+          "minimum": 1,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "source_fields": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 20,
+          "minItems": 1,
+          "title": "Source Fields",
+          "type": "array"
+        },
+        "summary": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sequence",
+        "source_fields",
+        "summary"
+      ],
+      "title": "EventSegment",
+      "type": "object"
+    },
+    "LeakageFlags": {
+      "additionalProperties": false,
+      "properties": {
+        "answer_in_question": {
+          "title": "Answer In Question",
+          "type": "boolean"
+        },
+        "answer_in_state": {
+          "title": "Answer In State",
+          "type": "boolean"
+        },
+        "identifier_or_phi": {
+          "title": "Identifier Or Phi",
+          "type": "boolean"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 20,
+          "title": "Notes",
+          "type": "array"
+        },
+        "temporal_leakage": {
+          "title": "Temporal Leakage",
+          "type": "boolean"
+        },
+        "unsupported_external_fact": {
+          "title": "Unsupported External Fact",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "answer_in_question",
+        "answer_in_state",
+        "unsupported_external_fact",
+        "identifier_or_phi",
+        "temporal_leakage",
+        "notes"
+      ],
+      "title": "LeakageFlags",
+      "type": "object"
+    },
+    "NoulCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Condition",
+          "type": "string"
+        },
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "noul",
+          "default": "noul",
+          "title": "Kind",
+          "type": "string"
+        },
+        "no_means": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "No Means",
+          "type": "string"
+        },
+        "yes_means": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Yes Means",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "instructions",
+        "condition",
+        "yes_means",
+        "no_means"
+      ],
+      "title": "NoulCriteria",
+      "type": "object"
+    },
+    "OrganSystem": {
+      "enum": [
+        "cardiovascular",
+        "respiratory",
+        "gastrointestinal",
+        "hepatobiliary",
+        "pancreatic",
+        "renal",
+        "urinary",
+        "reproductive_obstetric",
+        "neurologic",
+        "endocrine_metabolic",
+        "hematologic",
+        "immune_rheumatologic",
+        "musculoskeletal",
+        "dermatologic",
+        "ophthalmic",
+        "otolaryngologic_oral"
+      ],
+      "title": "OrganSystem",
+      "type": "string"
+    },
+    "Primitive": {
+      "enum": [
+        "choice",
+        "noul",
+        "score"
+      ],
+      "title": "Primitive",
+      "type": "string"
+    },
+    "ProposedEvidenceSpan": {
+      "additionalProperties": false,
+      "description": "A verbatim quote and offsets into one supplied candidate field.",
+      "properties": {
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "field": {
+          "maxLength": 200,
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.\\[\\]-]+$",
+          "title": "Field",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 8000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "field",
+        "quote",
+        "start",
+        "end"
+      ],
+      "title": "ProposedEvidenceSpan",
+      "type": "object"
+    },
+    "ScoreCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "instructions": {
+          "maxLength": 4000,
+          "minLength": 1,
+          "title": "Instructions",
+          "type": "string"
+        },
+        "kind": {
+          "const": "score",
+          "default": "score",
+          "title": "Kind",
+          "type": "string"
+        },
+        "levels": {
+          "items": {
+            "$ref": "#/$defs/ScoreLevel"
+          },
+          "maxItems": 10,
+          "minItems": 2,
+          "title": "Levels",
+          "type": "array"
+        }
+      },
+      "required": [
+        "kind",
+        "instructions",
+        "levels"
+      ],
+      "title": "ScoreCriteria",
+      "type": "object"
+    },
+    "ScoreLevel": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "label": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "value",
+        "label",
+        "description"
+      ],
+      "title": "ScoreLevel",
+      "type": "object"
+    },
+    "SecondaryCategory": {
+      "enum": [
+        "infection",
+        "oncology",
+        "psychiatric",
+        "icu"
+      ],
+      "title": "SecondaryCategory",
+      "type": "string"
+    },
+    "TaskType": {
+      "enum": [
+        "screening_risk",
+        "diagnosis",
+        "differential_diagnosis",
+        "investigation_interpretation",
+        "treatment_procedure",
+        "medication",
+        "adverse_event_complication",
+        "prognosis_outcome",
+        "follow_up_recurrence"
+      ],
+      "title": "TaskType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Model audit of a formal item; deliberately contains no gold field.",
+  "properties": {
+    "criteria": {
+      "discriminator": {
+        "mapping": {
+          "choice": "#/$defs/ChoiceCriteria",
+          "noul": "#/$defs/NoulCriteria",
+          "score": "#/$defs/ScoreCriteria"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/ChoiceCriteria"
+        },
+        {
+          "$ref": "#/$defs/NoulCriteria"
+        },
+        {
+          "$ref": "#/$defs/ScoreCriteria"
+        }
+      ],
+      "title": "Criteria"
+    },
+    "difficulty": {
+      "$ref": "#/$defs/Difficulty"
+    },
+    "event_structure": {
+      "items": {
+        "$ref": "#/$defs/EventSegment"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "Event Structure",
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/ProposedEvidenceSpan"
+      },
+      "maxItems": 20,
+      "minItems": 1,
+      "title": "Evidence",
+      "type": "array"
+    },
+    "leakage_flags": {
+      "$ref": "#/$defs/LeakageFlags"
+    },
+    "primary_organ": {
+      "$ref": "#/$defs/OrganSystem"
+    },
+    "primitive": {
+      "$ref": "#/$defs/Primitive"
+    },
+    "question": {
+      "maxLength": 8000,
+      "minLength": 1,
+      "title": "Question",
+      "type": "string"
+    },
+    "requires_review": {
+      "title": "Requires Review",
+      "type": "boolean"
+    },
+    "review_notes": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "title": "Review Notes",
+      "type": "array"
+    },
+    "scenarios": {
+      "items": {
+        "$ref": "#/$defs/ClinicalScenario"
+      },
+      "maxItems": 20,
+      "title": "Scenarios",
+      "type": "array"
+    },
+    "secondary_categories": {
+      "items": {
+        "$ref": "#/$defs/SecondaryCategory"
+      },
+      "maxItems": 10,
+      "title": "Secondary Categories",
+      "type": "array"
+    },
+    "state_fields": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 50,
+      "minItems": 1,
+      "title": "State Fields",
+      "type": "array"
+    },
+    "task_type": {
+      "$ref": "#/$defs/TaskType"
+    }
+  },
+  "required": [
+    "primary_organ",
+    "task_type",
+    "primitive",
+    "event_structure",
+    "question",
+    "criteria",
+    "state_fields",
+    "evidence",
+    "difficulty",
+    "secondary_categories",
+    "scenarios",
+    "leakage_flags",
+    "requires_review",
+    "review_notes"
+  ],
+  "title": "ExistingItemReview",
+  "type": "object"
+}

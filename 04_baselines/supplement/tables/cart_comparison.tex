@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{ED criticality on 2053 common valid records with complete CART inputs. AUROC includes patient-cluster 95 percent intervals. CART-raw is a score, not a probability; CART-OOF fits the score-to-probability mapping using only training folds.}
+\label{tab:baseline_cart}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrr}
+\toprule
+Method & AUROC [95 percent CI] & Brier \\
+\midrule
+CART-raw & 0.680 [0.657, 0.702] & -- \\
+CART-OOF & 0.676 [0.653, 0.699] & 0.223 \\
+LR & 0.789 [0.769, 0.808] & 0.188 \\
+CatBoost & 0.804 [0.784, 0.822] & 0.180 \\
+JEV-1.14 & 0.761 [0.740, 0.781] & 0.314 \\
+GPT-6.1-sol & 0.799 [0.779, 0.817] & 0.380 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

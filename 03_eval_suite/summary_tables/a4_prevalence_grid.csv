@@ -1,0 +1,13 @@
+cohort,task,label,observation_unit,label_count,eligible_count,fraction,lower_grid_prevalence,upper_grid_prevalence
+mimic_iv_clinical_source,ed_critical,positive,encounter,17766,339356,0.052352102217,0.05,0.1
+mimic_iv_clinical_source,ed_return_72h,positive,encounter,9933,205332,0.048375314125,0.01,0.05
+mimic_iv_clinical_source,inp_death,positive,encounter,9783,420606,0.023259297300,0.01,0.05
+mimic_iv_clinical_source,inp_icu_after_24h,positive,encounter,16128,354835,0.045452111545,0.01,0.05
+historical_clinical_sampling_pool,ed_critical,positive,encounter,6240,68485,0.091114842666,0.05,0.1
+historical_clinical_sampling_pool,ed_return_72h,positive,encounter,1259,30355,0.041475868885,0.01,0.05
+historical_clinical_sampling_pool,inp_death,positive,encounter,1971,54372,0.036250275877,0.01,0.05
+historical_clinical_sampling_pool,inp_icu_after_24h,positive,encounter,1954,41014,0.047642268494,0.01,0.05
+benchmark_eligible_source,ed_critical,positive,encounter,6077,67281,0.090322676536,0.05,0.1
+benchmark_eligible_source,ed_return_72h,positive,encounter,1224,29881,0.040962484522,0.01,0.05
+benchmark_eligible_source,inp_death,positive,encounter,1894,51990,0.036430082708,0.01,0.05
+benchmark_eligible_source,inp_icu_after_24h,positive,encounter,1854,39260,0.047223637290,0.01,0.05

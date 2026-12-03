@@ -1,0 +1,57 @@
+taxonomy_path: taxonomy.yaml
+default_cell_target: 100
+max_cell_target: 300
+max_per_cluster: 3
+records_per_shard: 5000
+gzip_output: true
+seed: 1729
+primitive_ratios:
+  choice: 0.45
+  noul: 0.35
+  score: 0.20
+difficulty_ratios:
+  easy: 0.30
+  medium: 0.45
+  hard: 0.25
+source_mix:
+  mimic: 0.60
+  pmc_patients: 0.40
+priority_cells:
+  cardiovascular/diagnosis: 300                 # ACS diagnosis
+  cardiovascular/treatment_procedure: 300       # ACS treatment
+  neurologic/diagnosis: 300                     # stroke diagnosis
+  neurologic/treatment_procedure: 300           # stroke treatment
+  pancreatic/diagnosis: 300
+  pancreatic/treatment_procedure: 300
+  cardiovascular/adverse_event_complication: 125
+  respiratory/adverse_event_complication: 125
+  gastrointestinal/adverse_event_complication: 125
+  hepatobiliary/adverse_event_complication: 125
+  pancreatic/adverse_event_complication: 125
+  renal/adverse_event_complication: 125
+  urinary/adverse_event_complication: 125
+  neurologic/adverse_event_complication: 125
+  endocrine_metabolic/adverse_event_complication: 125
+  hematologic/adverse_event_complication: 125
+  immune_rheumatologic/adverse_event_complication: 125
+  musculoskeletal/adverse_event_complication: 125
+  dermatologic/adverse_event_complication: 125
+  ophthalmic/adverse_event_complication: 125
+  otolaryngologic_oral/adverse_event_complication: 125
+  reproductive_obstetric/adverse_event_complication: 125
+  cardiovascular/prognosis_outcome: 125          # ICU is secondary metadata
+  respiratory/prognosis_outcome: 125
+  gastrointestinal/prognosis_outcome: 125
+  hepatobiliary/prognosis_outcome: 125
+  pancreatic/prognosis_outcome: 125
+  renal/prognosis_outcome: 125
+  urinary/prognosis_outcome: 125
+  reproductive_obstetric/prognosis_outcome: 125
+  neurologic/prognosis_outcome: 125
+  endocrine_metabolic/prognosis_outcome: 125
+  hematologic/prognosis_outcome: 125
+  immune_rheumatologic/prognosis_outcome: 125
+  musculoskeletal/prognosis_outcome: 125
+  dermatologic/prognosis_outcome: 125
+  ophthalmic/prognosis_outcome: 125
+  otolaryngologic_oral/prognosis_outcome: 125

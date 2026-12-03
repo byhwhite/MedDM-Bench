@@ -1,0 +1,33 @@
+{
+  "encoder": {
+    "model": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+    "checkpoint_sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+    "model_config_sha256": "9a41f334a8c444678772c0ebb9ab854c97ab350bced3a17b803e258d39c23dc0",
+    "feature": "raw projected 512-dimensional vision embedding, deterministic official evaluation transform",
+    "image_count": 1699,
+    "seconds": 282.62845847196877,
+    "device": "cpu",
+    "torch": "2.5.1+cu124",
+    "open_clip_torch": "2.32.0",
+    "timm": "1.0.15"
+  },
+  "input_sha256": {
+    "runs/mm-v3-formal-resume-20261007/selection_registry.json": "9d0660086bc22be2df238e33f539ebbeb7bb4078c575c117f0ef3242126a072a",
+    "staging/v3-mm-20261003/gold.jsonl.gz": "6497b989cfbd709d500a1ecc06fdeea79e0998528573d5ef1515a06a324d71c0",
+    "staging/v3-mm-20261003/cases_private.jsonl.gz": "0d6dfd2da133c1067a28b785583f3ce2c00f22348007157999bbe90f3188c52b",
+    "runs/traditional-baselines-20261109-v1/cxr/predictions.restricted.json": "3e7a686f5ce42e9b0704f7d1b2accbc9fdca52b1d0736e6f987553e34c6bcb09",
+    "runs/rebuttal-followup-20261120-v1/cxr/embeddings.restricted.npz": "665a82e8d0dea889ad53eb21bfd873c577e94c0335f8d07ec93e68e2ff60ebdc"
+  },
+  "fold_rows": 40,
+  "out_of_fold_predictions": 1897,
+  "eligible_patient_count": 1645,
+  "grid_C": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "paired_bootstrap": 2000
+}

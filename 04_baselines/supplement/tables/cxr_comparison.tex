@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Seven findings on the original Table 2c common supports (210, 185, 173, 205, 211, 189, 34). Cells: AUROC / Brier. DenseNet121 uses fixed CheXpert-only pretraining and image-only input; the other rows use clinical text plus the native image. Support devices is unsupported by this classifier.}
+\label{tab:baseline_cxr}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Atelectasis & Cardiomegaly & Consolidation & Edema & Lung Opacity & Effusion & Pneumothorax \\
+\midrule
+JEV-1.14 & 0.907 / 0.141 & 0.936 / 0.111 & 0.927 / 0.109 & 0.982 / 0.138 & 0.895 / 0.152 & 0.947 / 0.109 & 0.852 / 0.244 \\
+GPT-6.1-sol & 0.880 / 0.163 & 0.933 / 0.110 & 0.921 / 0.172 & 0.981 / 0.228 & 0.888 / 0.146 & 0.950 / 0.119 & 0.797 / 0.251 \\
+Gemini-3.5-Flash & 0.832 / 0.174 & 0.839 / 0.195 & 0.869 / 0.157 & 0.958 / 0.172 & 0.833 / 0.179 & 0.826 / 0.212 & 0.788 / 0.286 \\
+DeepSeek-V4.1-Flash & 0.761 / 0.219 & 0.805 / 0.184 & 0.803 / 0.192 & 0.903 / 0.151 & 0.743 / 0.235 & 0.841 / 0.177 & 0.595 / 0.339 \\
+GLM-5.3-FlashX & 0.861 / 0.154 & 0.915 / 0.119 & 0.863 / 0.177 & 0.949 / 0.257 & 0.787 / 0.220 & 0.905 / 0.178 & 0.701 / 0.299 \\
+Lingshu-32B & 0.801 / 0.175 & 0.840 / 0.169 & 0.836 / 0.137 & 0.906 / 0.075 & 0.767 / 0.243 & 0.833 / 0.130 & 0.679 / 0.204 \\
+HuatuoGPT-Vision-34B & 0.683 / 0.290 & 0.813 / 0.192 & 0.695 / 0.260 & 0.903 / 0.092 & 0.754 / 0.240 & 0.765 / 0.226 & 0.500 / 0.382 \\
+DenseNet121-CheXpert & 0.862 / 0.150 & 0.919 / 0.119 & 0.877 / 0.202 & 0.962 / 0.098 & 0.808 / 0.177 & 0.918 / 0.114 & 0.692 / 0.353 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

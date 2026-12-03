@@ -1,0 +1,61 @@
+{
+  "item": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0001",
+    "primitive": "noul",
+    "organ": "respiratory",
+    "task_type": "prognosis_outcome",
+    "question": "Will this synthetic patient die during the hospital admission?",
+    "state": {
+      "note": "Fully synthetic example, not derived from any real record.",
+      "age_band": "60-69",
+      "vitals": {
+        "heart_rate": 112,
+        "systolic_bp": 88,
+        "spo2": 89,
+        "temperature_c": 38.4
+      },
+      "labs": {
+        "lactate_mmol_l": 4.8,
+        "creatinine_mg_dl": 2.1,
+        "wbc_k_ul": 19.5
+      },
+      "image": "images/synthetic_cxr_001.png"
+    },
+    "criteria": {
+      "kind": "noul",
+      "instructions": "Answer Yes or No using only the supplied early evidence.",
+      "condition": "In-hospital death before discharge.",
+      "yes_means": "The patient dies during this admission.",
+      "no_means": "The patient survives to discharge."
+    },
+    "metadata": {
+      "source_family": "other",
+      "difficulty": "easy",
+      "gold_grade": "G2",
+      "provenance_ref": "synthetic-smoke-provenance-0001",
+      "cluster_id": "synthetic-smoke-cluster-0001",
+      "tags": [
+        "synthetic",
+        "smoke"
+      ],
+      "generation_method": "synthetic-smoke",
+      "reviewed": false,
+      "quality_score": 1.0
+    }
+  },
+  "gold": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0001",
+    "answer": {
+      "kind": "noul",
+      "probability": 1.0,
+      "label": true
+    },
+    "grade": "G2",
+    "rule_id": "synthetic-smoke-rule"
+  },
+  "synthetic_prediction": {
+    "probability": 0.82
+  }
+}

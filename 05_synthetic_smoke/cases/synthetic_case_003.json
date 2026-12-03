@@ -1,0 +1,87 @@
+{
+  "item": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0003",
+    "primitive": "score",
+    "organ": "respiratory",
+    "task_type": "screening_risk",
+    "question": "Assign the ED acuity (ESI 1-5) for this synthetic patient.",
+    "state": {
+      "note": "Fully synthetic example, not derived from any real record.",
+      "age_band": "40-49",
+      "vitals": {
+        "heart_rate": 105,
+        "systolic_bp": 118,
+        "spo2": 93,
+        "temperature_c": 37.8
+      },
+      "image": "images/synthetic_cxr_003.png"
+    },
+    "criteria": {
+      "kind": "score",
+      "instructions": "Return exactly one ordinal level.",
+      "levels": [
+        {
+          "value": 1,
+          "label": "ESI 1",
+          "description": "Immediate life-saving intervention"
+        },
+        {
+          "value": 2,
+          "label": "ESI 2",
+          "description": "High risk / emergent"
+        },
+        {
+          "value": 3,
+          "label": "ESI 3",
+          "description": "Urgent, multiple resources"
+        },
+        {
+          "value": 4,
+          "label": "ESI 4",
+          "description": "Less urgent, one resource"
+        },
+        {
+          "value": 5,
+          "label": "ESI 5",
+          "description": "Non-urgent, no resources"
+        }
+      ]
+    },
+    "metadata": {
+      "source_family": "other",
+      "difficulty": "easy",
+      "gold_grade": "G2",
+      "provenance_ref": "synthetic-smoke-provenance-0003",
+      "cluster_id": "synthetic-smoke-cluster-0003",
+      "tags": [
+        "synthetic",
+        "smoke"
+      ],
+      "generation_method": "synthetic-smoke",
+      "reviewed": false,
+      "quality_score": 1.0
+    }
+  },
+  "gold": {
+    "schema_version": "1.0.0",
+    "item_id": "synthetic-smoke-item-0003",
+    "answer": {
+      "kind": "score",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    "grade": "G2",
+    "rule_id": "synthetic-smoke-rule"
+  },
+  "synthetic_prediction": {
+    "value": 2.0,
+    "level_probabilities": {
+      "1": 0.1,
+      "2": 0.6,
+      "3": 0.25,
+      "4": 0.04,
+      "5": 0.01
+    }
+  }
+}
