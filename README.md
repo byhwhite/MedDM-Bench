@@ -4,11 +4,13 @@
 
 ### Multimodal Evaluation of Decision Models in Medicine
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.05872-b31b1b.svg?style=flat-square)](https://arxiv.org/abs/2612.05872)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-2563EB.svg?style=flat-square)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB.svg?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![Dataset: PhysioNet MIMIC](https://img.shields.io/badge/Data-PhysioNet_DUA_Compliant-0D9488.svg?style=flat-square)](LICENSES/DATA_USAGE.md)
 [![Tasks: 14 Clinical Tasks](https://img.shields.io/badge/Benchmark-14_Tasks_%C2%B7_10%2C021_Records-7C3AED.svg?style=flat-square)](#benchmark-composition)
 
+[Paper](https://arxiv.org/abs/2612.05872) •
 [Overview](#overview) •
 [Key Findings](#key-findings) •
 [Benchmark Composition](#benchmark-composition) •
@@ -168,10 +170,13 @@ shasum -a 256 -c SHA256SUMS.txt
 If you find **MedDM-Bench** useful in your research, please consider citing:
 
 ```bibtex
-@misc{meddmbench2026,
-  title  = {MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine},
-  author = {Bai, Yunhao and Qiu, Zhongwei and Guo, Guangyu and Zhong, Wenqi and Jiang, Juntao and Yu, Qinji and MOK, Tony C. W. and Zhang, Ling and Wang, Yan},
-  year   = {2026},
-  url    = {https://github.com/byhwhite/MedDM-Bench}
+@misc{bai2026meddmbench,
+  title         = {MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine},
+  author        = {Yunhao Bai and Zhongwei Qiu and Guangyu Guo and Wenqi Zhong and Juntao Jiang and Qinji Yu and Tony C. W. Mok and Ling Zhang and Yan Wang},
+  year          = {2026},
+  eprint        = {2612.05872},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.05872}
 }
 ```
